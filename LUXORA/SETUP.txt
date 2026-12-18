@@ -1,0 +1,35 @@
+LUXORA WEBSITE - SETUP
+
+FOLDER STRUCTURE
+LUXORA/
+  index.html            Main page (all pages are rendered inside it by the router)
+  css/style.css         Main design and responsive layout
+  css/product-detail.css  Clickable cards + product detail page styles
+  data/products.js      60 products (edit here to add/change products)
+  js/utils.js           Helpers (money, escape, toast, route)
+  js/images.js          Image sizes, fallbacks, hero/category photos
+  js/store.js           State (cart, wishlist, filters)
+  js/components.js      Product card, grid, category cards
+  js/pages/home.js      Home
+  js/pages/shop.js      Shop (search, filters, sort, pagination)
+  js/pages/products.js  Products page (browse by category)
+  js/pages/gallery.js   Gallery
+  js/pages/product.js   Product DETAIL page
+  js/pages/cart.js      Cart, Wishlist, Checkout, Confirmation
+  js/pages/about.js     About
+  js/pages/contact.js   Contact
+  js/pages/auth.js      Login / Register
+  js/router.js          Page routing (#home, #shop, #products, #product/slug ...)
+  js/events.js          Click / input / submit handlers
+  js/main.js            Start-up
+
+HOW TO RUN
+Just double-click index.html (no server needed), or use VS Code Live Server.
+
+PRODUCT DETAIL
+Click anywhere on a product card (image, name, price) to open its detail page: #product/<slug>.
+Add to Cart / Buy Now / Wishlist buttons on the card still work without opening the page.
+
+NOTES
+- Checkout, login, registration, contact and newsletter are frontend demonstrations only.
+- Product photos load from Unsplash and need an internet connection.
